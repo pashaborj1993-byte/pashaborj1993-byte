@@ -32,3 +32,7 @@ For consequential actions—customer commitments, payments, access changes, or e
 ## Current focus
 
 Business operations systems, customer-facing applications, practical AI agents, and workflow automation for service businesses and operations-heavy teams.
+
+## Contact
+
+[LinkedIn — Pasha Borjkhani](https://www.linkedin.com/in/pasha-borjkhani-28738086/)
